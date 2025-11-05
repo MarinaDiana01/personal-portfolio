@@ -1,0 +1,38 @@
+.swiper-pagination-bullet {
+  width: 0.75rem;
+  height: 0.75rem;
+  background-color: var(--gray);
+  opacity: 0.7;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: var(--primary);
+  opacity: 1;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 2rem;
+  color: var(--primary);
+  transition: transform 0.2s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  transform: scale(1.08);
+}
+
+@media screen and (min-width: 1024px) {
+  .swiper-button-prev {
+    left: 0.1rem;
+  }
+
+  .swiper-button-next {
+    right: 0.1rem;
+  }
+}
+
+

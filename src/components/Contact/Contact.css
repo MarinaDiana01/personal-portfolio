@@ -1,0 +1,16 @@
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.875rem;
+}
+
+#contact {
+  margin-bottom: 3.75rem;
+}
+
+@media screen and (min-width: 1024px) {
+  #contact {
+    margin-bottom: 9rem;
+  }
+}

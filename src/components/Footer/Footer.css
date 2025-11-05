@@ -1,0 +1,8 @@
+.footer-container {
+  font-size: 0.594rem;
+  font-weight: var(--fw-footer);
+  text-align: center;
+  background-color: var(--primary);
+  color: var(--secondary);
+  padding: 0.375rem;
+}

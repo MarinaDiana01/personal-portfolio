@@ -1,0 +1,227 @@
+.home-image {
+  position: relative;
+  width: 12.875rem;
+  height: 12.875rem;
+  background-color: var(--bg-profile-picture);
+  border: 3px solid var(--accent);  
+  border-radius: 30% 90% 14% 100% / 50% 40% 14% 40%;
+  margin: 0.75rem auto 1.875rem;
+  overflow: hidden;
+  transform: rotate(14deg);
+}
+
+.profile-picture {
+  position:absolute;
+  width: 12.125rem;
+  height: auto;
+  transform: rotate(-20deg) translate(16px, -38px);
+}
+
+.home-content {
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.home-greeting {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.wave {
+  display: inline-block; 
+  transform-origin: 70% 70%;
+  animation: wave-animation 2.5s infinite;
+}
+
+@keyframes wave-animation {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10%, 30%, 50% { transform: rotate(14deg); }
+  20%, 40% { transform: rotate(-8deg); }
+}
+
+.home-name {
+  font-size: 1.375rem;
+  color: var(--base);
+}
+
+.home-role {
+  font-size: 1.25rem;
+  font-weight: 500;
+  width: 0;
+  border-right: 3px solid var(--primary); 
+  border-radius: 2px;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3.5s linear forwards, blink 1s infinite;
+}
+
+@keyframes typing {
+  to { width: 21.1ch; }
+}
+
+@keyframes blink {
+  30% { border-color: transparent; }
+}
+
+.home-description {
+  font-size: 0.9375rem;
+  font-weight: 300;
+  color: var(--base);
+  margin: 0.875rem 0 1rem;
+}
+
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.home-contact-button, .home-download-button {
+  display: flex; 
+  align-items: center; 
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  background-color: var(--base);
+  color: var(--secondary);
+  padding: 0.7rem 1.375rem;
+  border: 2px solid var(--base);
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.home-contact-button {
+  gap: 0.3125rem;
+  background-color: var(--secondary);
+  color: var(--base);
+}
+
+.home-contact-button::before {
+  content: "►";
+  font-size: 0.938rem;
+  opacity: 1;
+  animation: arrow-move 2.5s infinite ease-in-out;
+}
+
+@keyframes arrow-move {
+  0% { transform: translateX(-8px); opacity: 0; }
+  50% { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(-8px); opacity: 0; }
+}
+
+.home-contact-button:hover::before {
+  opacity: 1;
+  transform: translateX(0); 
+  animation: none; 
+}
+
+.home-contact-button:hover, 
+.home-download-button:hover {
+  transform: scale(1.03); 
+  transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+@media screen and (min-width: 1024px) {
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+  }
+
+  .home-wrapper {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .home-image {
+    width: 330px; 
+    height: 330px; 
+    margin: 25px 10px;
+  }
+
+  .profile-picture {
+    width: 310px; 
+    height: 404px; 
+  }
+
+  .home-content {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .home-buttons {
+    justify-self: flex-start;
+  }
+}
+
+.home-scroll-container {
+  bottom: 3rem;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+  gap: 0.25rem;
+}
+
+.home-scroll-mouse {
+  width: 30px;
+  height: 50px;
+  border: 2px solid var(--primary);
+  border-radius: 25px;
+}
+
+.home-scroll-mouse::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background: var(--primary);
+  border-radius: 50%;
+  transform: translateX(-50%);
+  animation: scroll 1.5s infinite;
+}
+
+@keyframes scroll {
+  0% { 
+    opacity: 1; 
+    transform: translateX(-50%); 
+  }
+
+  100% { 
+    opacity: 0; 
+    transform: translate(-50%, 26px); 
+  }
+}
+
+.home-scroll-arrow {
+  width: 16px;
+  height: 16px;
+  border-right: 2px solid var(--primary);
+  border-bottom: 2px solid var(--primary);
+  transform: rotate(45deg);
+  animation: arrowFade 1.5s infinite;
+}
+
+@keyframes arrowFade {
+  0%, 100% { 
+    opacity: 0; 
+  }
+
+  50% {
+    opacity: 1; 
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .home-scroll-container {
+  display: flex;
+  }
+}
+
+
+
+
+

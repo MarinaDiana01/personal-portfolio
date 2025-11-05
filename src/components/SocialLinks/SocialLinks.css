@@ -1,0 +1,124 @@
+.social-links-container, .social-links-button, .social-links-list li a {
+  display: flex;
+  align-items: center;
+  color: var(--secondary);
+}
+
+.social-links-container {
+  position: fixed;
+  bottom:8px;
+  left: 24px;
+  z-index: 2;
+  gap: 0.5rem;
+}
+
+.social-links-button {
+  justify-content: center;
+  width: 1.625rem;
+  height: 1.625rem;
+  background-color: var(--action);
+  border: 1px solid var(--gray);
+  border-radius: 50%;
+  box-shadow: var(--shadow-button);
+  cursor: pointer;
+}
+
+.social-links-button svg, .social-links-list li a svg {
+  font-size: 1.125rem;
+}
+
+.social-links-list {
+  display: flex;
+  gap: 1.25rem;
+  height: 1.875rem;
+  background-color: var(--action);
+  padding: 0 1.75rem;
+  opacity: 0;
+  border: 1px solid var(--gray);
+  border-radius: 16px;
+  list-style-type: none;
+  transform: translateX(-10px);
+  transition: transform 0.4s ease-in-out, opacity 0.3s ease-in-out;
+  box-shadow: var(--shadow-button);
+  pointer-events: none;
+}
+
+.social-links-list.visible {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.social-links-list li a{
+  height: 100%;
+}
+
+.social-links-list li svg {
+  transition: transform 0.2s ease;
+}
+
+.social-links-list li svg:hover {
+  transform: scale(1.17);
+}
+
+.social-links-line {
+  display: none;
+  width: 0.125rem;
+  height: 6.875rem;
+}
+
+@media screen and (min-width: 1024px){
+  .social-links-container {
+    bottom: 0;
+    left: 30px;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .social-links-button {
+    display: none;
+  }
+
+  .social-links-list {
+    flex-direction: column;
+    gap: 0.75rem;
+    height: auto;
+    background-color: transparent;
+    opacity: 1;
+    padding: 0;
+    border: none;
+    transform: none;
+    box-shadow: none;
+  }
+
+  .social-links-list li {
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: var(--shadow-inset-links);
+  }
+
+  .social-links-list li a {
+    justify-content: center;
+    color: var(--primary);
+  }
+
+  .social-links-list li a svg {
+    font-size: 1.25rem;
+    pointer-events: auto;
+  }
+
+  .social-links-line {
+    display: block;
+    background-color: var(--primary);
+  }
+}
+
+
+
+
+
+
+

@@ -1,0 +1,51 @@
+.back-to-top-container {
+  position: fixed;
+  right: 24px;
+  bottom: 8px;
+  z-index: 1;
+  display: none;
+  width: 1.875rem;
+  height: 1.875rem;
+  border-radius: 50%;
+}
+
+.back-to-top-container.show {
+  display: block; 
+}
+
+.back-to-top-container button {
+  width: 100%;
+  height: 100%;
+  background-color: var(--secondary);
+  border: 2px solid var(--action);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-button);
+  cursor: pointer;
+}
+
+.back-to-top-container button:hover {
+  background-color: var(--action); 
+  color: var(--secondary);
+}
+
+.back-to-top-container button svg {
+  font-size: 1.563rem;
+  color: var(--primary);
+  transition: transform 0.3s ease, margin-top 0.3s ease;
+}
+
+.back-to-top-container button:hover svg {
+  color: var(--secondary);
+  margin-top: -4px;
+  transform: scale(1.1); 
+}
+
+@media screen and (min-width: 1024px) {
+  .back-to-top-container {
+    bottom: 12px;
+  }
+}
+ 
+
+

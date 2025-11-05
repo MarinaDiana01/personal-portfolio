@@ -1,0 +1,61 @@
+.portfolio-header {
+  height: 80px;
+}
+
+.portfolio-container > :not(.portfolio-header,.social-links-container,.back-to-top-container, .footer-container) {
+  padding: 1.5rem;
+}
+
+.portfolio-main {
+  display: flex;
+  flex-direction: column;
+  gap: 6.5rem;
+}
+
+.section-spacing {
+  scroll-margin-top: 100px; 
+}
+
+@media screen and (min-width: 768px) {
+  .portfolio-container > :not(.portfolio-header,.social-links-container,.back-to-top-container, .footer-container) {
+    padding: 3.125rem;
+  }
+
+}
+
+@media screen and (min-width: 1024px) {
+  .portfolio-header {
+    position: fixed;
+    z-index: 2;
+  }
+
+  .portfolio-container .portfolio-main {
+    align-items: center;
+    padding: 9rem 6.5rem 5rem;
+    gap: 214px;
+  }
+
+  section {
+    max-width: 1200px;
+    width: 100%;
+  }
+
+  .section-spacing {
+    scroll-margin-top: 94px;
+  }
+
+  #home {
+    scroll-margin-top: 190px;  
+  }
+
+  #about-me {
+    padding-top: 50px;
+  }
+}
+
+
+
+
+
+
+
